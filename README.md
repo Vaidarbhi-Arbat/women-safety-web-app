@@ -51,7 +51,7 @@ women-safety-web-app/
 
 ## 👨‍💻 Developer
 
-**Parth Zadey**
+**Vaiduu Bhai**
 
 ## 📄 License
 
