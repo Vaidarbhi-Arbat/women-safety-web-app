@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Women Safety</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-shield-heart"></i>
+            <h2>Women Safety</h2>
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                Live Location
+            </li>
+
+            <li>
+                <i class="fa-solid fa-users"></i>
+                Contacts
+            </li>
+
+            <li>
+                <i class="fa-solid fa-building-shield"></i>
+                Nearby Police
+            </li>
+
+            <li>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                History
+            </li>
+
+            <li id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Top Bar -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1 id="welcomeUser">Welcome 👋</h1>
+
+                <p id="userEmail"></p>
+
+            </div>
+
+        </div>
+
+        <!-- Dashboard Cards -->
+
+        <div class="cards">
+
+            <!-- SOS -->
+
+            <div class="card sos">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <h3>Emergency SOS</h3>
+
+                <button id="sosBtn">
+                    Send SOS
+                </button>
+
+            </div>
+
+            <!-- Location -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>Live Location</h3>
+
+                <button id="locationBtn">
+                    Get Location
+                </button>
+
+            </div>
+
+            <!-- Police -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-building-shield"></i>
+
+                <h3>Nearby Police</h3>
+
+                <button id="policeBtn">
+                    Open Maps
+                </button>
+
+            </div>
+
+            <!-- History -->
+
+            <div class="card">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <h3>Emergency History</h3>
+
+                <button id="historyBtn">
+                    View History
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Emergency Contacts -->
+
+        <section class="contacts">
+
+            <h2>Emergency Contacts</h2>
+
+            <div class="contact-form">
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Contact Name">
+
+                <input
+                    type="text"
+                    id="contactNumber"
+                    placeholder="Phone Number">
+
+                <button id="saveContact">
+
+                    Save Contact
+
+                </button>
+
+            </div>
+
+            <div id="contactList">
+
+            </div>
+
+        </section>
+
+        <!-- Location -->
+
+        <section class="location-box">
+
+            <h2>Your Current Location</h2>
+
+            <div id="result">
+             Click "Get Location"
+            </div>
+
+                <iframe
+                  id="mapFrame"
+                   width="100%"
+                   height="350"
+                   style="border:0;border-radius:15px;margin-top:20px;"
+                   loading="lazy">
+                </iframe>
+
+        </section>
+
+        <!-- SOS History -->
+
+        <section class="history">
+
+            <h2>Emergency History</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Date</th>
+
+                        <th>Time</th>
+
+                        <th>Location</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="historyTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="firebase/dashboard.js"></script>
+
+</body>
+
+</html>
